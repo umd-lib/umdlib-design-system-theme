@@ -416,6 +416,14 @@
   background-position-y: 2px;
 }
 
+.icon-pad-right {
+  padding-right: 1rem;
+}
+
+.icon-pad-left {
+  padding-left: 1rem;
+}
+
 /* layout */
 .l-flex-row {
   display: flex;

@@ -1,6 +1,6 @@
 {
   "name": "@umd-libraries/design-system-components",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Standalone Lit web components for the UMD Libraries design system.",
   "type": "module",
